@@ -18,10 +18,6 @@
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlpremFqbkZIR21sVUhzVWlaVnZIZ1h5SUJOakVocnlBQVBKK3lycCtJSkJIbnhuWjlhZzVOVG5IaXE3M2xYcG40bmF5VklNbkZmeVhIZWtKNG1zTklXN3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcwOTYxCWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzVfYW1kNjQuQXBwSW1hZ2UKYzg1UjVFMmQybjRiYS81S1NSQ0laSFNEdEF3d3J3ckU1TjdQRmlpKzFDWFhSNUdYRVhGL0M3aTA5ZytmcE9LU0RvcHIzVXdUdGtHVGZuZjRqSHZIQ3c9PQo=",
       "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.75/suvidha-linux-x86_64.AppImage"
-    },
-    "windows-verification-tampered-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlpremFla2xNWUdJajk1YzVOeVNWQnZ6dy9IVzRJZHl1TWZncHZCcTB6bklOY0o2SFV1L0dGWlhHZ0x0ZG5iMjN4ajRNV3ova1lYS2tudUdmeXZRRnRsdUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcxMDY4CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43NQpxWlNacmdPSEM4bEpJQlFzR0pzYWd6ZEdCc1p2dUhZeFpuaXBVR3ZRSDRQZWZ6QkZjaTFmSWV3NktHWFVSSUQ0c2tuNTdMSThXanJVbk9HU0FmRmhBZz09Cg==",
-      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.75/verification-tampered-setup.exe"
     }
   }
 }
