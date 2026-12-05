@@ -1,23 +1,23 @@
 {
-  "version": "1.0.77",
-  "notes": "Suvidha Diagnostics 1.0.77",
-  "pub_date": "2026-12-05T21:26:13.647Z",
+  "version": "1.0.78",
+  "notes": "Suvidha Diagnostics 1.0.78",
+  "pub_date": "2026-12-05T22:28:31.840Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlpreldVN2RXRmorbVVLa2tiTlJ1V2dvOUhLY2R6QWR4VjZ1cC9TUFVEdjFjWlZid2s2dWxFYzJKMGhOenNiWWNYckdPMmVWZU4xeVBOVTdqZDI1SUN2a1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA1ODU2CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43NwpYL2IwSUpnQWhhR05NK2dqMFdldE12N2FnQWZsekd2VUE0RUdtMHpQMmdvUGFWczA4Y210djB2cUoyUk5DM0FlU1Q2bmdXZWYwTTdPUGRwcjc2aFlBQT09Cg==",
-      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.77/suvidha-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelcwUVNJUnlqeHl4NHgxUW1rYmhkODF6RjE1c2M2aDh1VGRDVXM3MTNFeTAyWFcwQ1FIeFRVdDB3YThobGNReEtpU1N0ME5oQ0FTYXZVd09DdGp6QVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NTg3CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC43OApkdnBTUmQzWFk3YkJBckFsK0daOWh6S1NiVVpnRkZabWxiRmd5MW1aaE85eVZkV0IrdUlJWXlUVkdsbmJDLzN3bnMyQTJmOVVlN3RIczBwOG4zQWlCdz09Cg==",
+      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.78/suvidha-windows-x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelVicU9XUVNoZm9KUXFkMHZoRUhmTjk3L1FIVjNsSXhkVzh6TzdsTjFKZFRPNVV4aHM1ekw1bWpNYStKRVNLcXM5NW5URWU4VC9KSjZtNEtjN2EwaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA1NzI5CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjc3CisxUmNXVE1RYU9OcE4rN3lwTlRHdnpoeS9NUzI4N1VnUFhwRkhkU1lBY3ZHTkxzK1lrRlQ3S0kwRkpBNUhWaEdsRkw3TWNFVGZsYTY0aXhKME9nQkJnPT0K",
-      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.77/suvidha-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelhQWUlObXVtVVFVbzFUWC9iM1N0VWd2OGViWEpEZk9SNUlYOWdXTUp4RDBvUFMxZUxpYlhpU2JqWDdhUndaRjYrbEhnWkJQUStXRHdaRm5mY0FjcHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NDgyCWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjc4ClVVSVVIZUd6Y1pBS29aanU3N2JuSFM3NElLZ3hjdWFJVklRQWVLS0tKRmtxMi92TnZCUW0ra2I2R3RvQTY1TkxxTUN4VHdBb3daTG5zWEIxNVhiUkRnPT0K",
+      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.78/suvidha-macos-universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelVicU9XUVNoZm9KUXFkMHZoRUhmTjk3L1FIVjNsSXhkVzh6TzdsTjFKZFRPNVV4aHM1ekw1bWpNYStKRVNLcXM5NW5URWU4VC9KSjZtNEtjN2EwaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA1NzI5CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjc3CisxUmNXVE1RYU9OcE4rN3lwTlRHdnpoeS9NUzI4N1VnUFhwRkhkU1lBY3ZHTkxzK1lrRlQ3S0kwRkpBNUhWaEdsRkw3TWNFVGZsYTY0aXhKME9nQkJnPT0K",
-      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.77/suvidha-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelhQWUlObXVtVVFVbzFUWC9iM1N0VWd2OGViWEpEZk9SNUlYOWdXTUp4RDBvUFMxZUxpYlhpU2JqWDdhUndaRjYrbEhnWkJQUStXRHdaRm5mY0FjcHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NDgyCWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjc4ClVVSVVIZUd6Y1pBS29aanU3N2JuSFM3NElLZ3hjdWFJVklRQWVLS0tKRmtxMi92TnZCUW0ra2I2R3RvQTY1TkxxTUN4VHdBb3daTG5zWEIxNVhiUkRnPT0K",
+      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.78/suvidha-macos-universal.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlpremZCc1pUenFwcTM3Y04vdmF3M2RGMkZ4OGRPUkljN1BINFpQQWZIY0dMaVBsRDZjUVFHVWpQTk12bFpKQ0ZGZ2l1eE9GVWVsL3plYU40cGl3OFVkTWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA1NzUzCWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzdfYW1kNjQuQXBwSW1hZ2UKYU9VM1VSQ3I5eTVweWZCT1AwNmo1YTFjd016NHRQTXpyOG85VDhROVVsVXp1TWlWZGZSSnN4WUFIWElUcDhEZXlGdkNyMVJyQjlUdGZTakNDN21BRFE9PQo=",
-      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.77/suvidha-linux-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0wvRXVpYlprelJHM2ZybWo1cDE1ZmdWZjVyQVdJcGYvY1ZxdTI1bkFPYTE1a3hvSlpPWjFvVGZubFhYTE12UHBzNE1uMk9JbE1ZdXZRZkRvUHJyUU9CaERYdjdDY0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NDk3CWZpbGU6U3V2aWRoYSBEaWFnbm9zdGljc18xLjAuNzhfYW1kNjQuQXBwSW1hZ2UKRTlFNkk4QmZpNEJTQjh6VDllZERjNW9nc0dWa20vTVFFY3RXODRwcVI1UVYrSXpOczBZTXVsOVdhcm1mdE1pdmpuQUxGbGp1VHFxcnc2Zlk5blFjQUE9PQo=",
+      "url": "https://github.com/whysopriyank/suvidha-clinic-updates/releases/download/v1.0.78/suvidha-linux-x86_64.AppImage"
     }
   }
 }
